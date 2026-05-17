@@ -1,0 +1,763 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Glass Morphism Effect */
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    transition: background 0.3s ease, border 0.3s ease;
+    will-change: background, border;
+}
+
+/* Buttons */
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.2s ease, transform 0.2s ease;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+/* Input Fields */
+.input-field {
+    width: 100%;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    color: white;
+    font-size: 1rem;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #667eea;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.input-field::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* Math Background Animation */
+.math-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0.1;
+    background-image: 
+        repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(255,255,255,.05) 35px, rgba(255,255,255,.05) 70px);
+}
+
+/* Flow Animation */
+.flow-step {
+    text-align: center;
+}
+
+.flow-box {
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    padding: 1.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.flow-arrow {
+    font-size: 2rem;
+    color: #667eea;
+    margin: 0.5rem 0;
+    animation: bounce 1s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Carousel */
+.carousel-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.carousel-content {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    font-size: 3rem;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+.carousel-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-btn.left {
+    left: -25px;
+}
+
+.carousel-btn.right {
+    right: -25px;
+}
+
+.example-card {
+    min-width: 100%;
+    padding: 2rem;
+}
+
+.carousel-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.carousel-dot.active {
+    background: #667eea;
+    width: 30px;
+    border-radius: 6px;
+}
+
+/* Quiz */
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    transition: width 0.3s ease;
+}
+
+.answer-option {
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 1rem 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.1rem;
+}
+
+.answer-option:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateX(10px);
+}
+
+.answer-option.correct {
+    background: rgba(34, 197, 94, 0.3);
+    border-color: #22c55e;
+    animation: correctAnswer 0.5s ease;
+}
+
+.answer-option.wrong {
+    background: rgba(239, 68, 68, 0.3);
+    border-color: #ef4444;
+    animation: wrongAnswer 0.5s ease;
+}
+
+@keyframes correctAnswer {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+@keyframes wrongAnswer {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    75% { transform: translateX(10px); }
+}
+
+/* Typing Effect */
+.typing-text {
+    overflow: hidden;
+    border-right: 3px solid #667eea;
+    white-space: nowrap;
+    animation: typing 3s steps(40, end), blink-caret 0.75s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent; }
+    50% { border-color: #667eea; }
+}
+
+/* Light Theme - Optimized */
+body.light-theme {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #1e293b;
+}
+
+body.light-theme .glass-card {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    transition: background 0.3s ease, border 0.3s ease;
+}
+
+body.light-theme .input-field {
+    background: rgba(255, 255, 255, 0.8);
+    color: #1e293b;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+body.light-theme nav {
+    background: rgba(255, 255, 255, 0.9) !important;
+    transition: background 0.3s ease;
+}
+
+body.light-theme .nav-link {
+    color: #1e293b;
+    transition: color 0.3s ease;
+}
+
+body.light-theme footer {
+    background: rgba(255, 255, 255, 0.9) !important;
+}
+
+body.light-theme .text-blue-200,
+body.light-theme .text-blue-300 {
+    color: #1e293b !important;
+}
+
+/* Responsive Design */
+
+/* Mobile First - Base styles for mobile (320px - 767px) */
+@media (max-width: 767px) {
+    /* Typography */
+    .typing-text {
+        font-size: 2rem !important;
+        animation: none;
+        border-right: none;
+        white-space: normal;
+    }
+    
+    h1 {
+        font-size: 2.5rem !important;
+    }
+    
+    h2 {
+        font-size: 2rem !important;
+    }
+    
+    h3 {
+        font-size: 1.5rem !important;
+    }
+    
+    /* Navigation */
+    nav .container {
+        padding: 1rem !important;
+    }
+    
+    nav .text-2xl {
+        font-size: 1.25rem !important;
+    }
+    
+    nav .hidden.md\\:flex {
+        display: none !important;
+    }
+    
+    /* Add mobile menu button */
+    .mobile-menu-btn {
+        display: block !important;
+        background: rgba(59, 130, 246, 0.3);
+        padding: 0.5rem;
+        border-radius: 0.5rem;
+    }
+    
+    /* Sections */
+    section {
+        padding: 3rem 1rem !important;
+    }
+    
+    section.pt-32 {
+        padding-top: 6rem !important;
+    }
+    
+    /* Cards */
+    .glass-card {
+        padding: 1.5rem !important;
+        margin-bottom: 1.5rem;
+    }
+    
+    /* Buttons */
+    .btn-primary, .btn-secondary {
+        padding: 0.75rem 1.5rem !important;
+        font-size: 0.875rem !important;
+        width: 100%;
+        text-align: center;
+    }
+    
+    /* Carousel */
+    .carousel-btn {
+        width: 35px !important;
+        height: 35px !important;
+        font-size: 1.5rem !important;
+    }
+    
+    .carousel-btn.left {
+        left: 5px !important;
+    }
+    
+    .carousel-btn.right {
+        right: 5px !important;
+    }
+    
+    /* Flow boxes */
+    .flow-box {
+        padding: 1rem !important;
+        font-size: 1rem !important;
+    }
+    
+    .flow-arrow {
+        font-size: 1.5rem !important;
+    }
+    
+    /* Input fields */
+    .input-field {
+        padding: 0.75rem !important;
+        font-size: 0.875rem !important;
+    }
+    
+    /* Grid layouts */
+    .grid.md\\:grid-cols-2,
+    .grid.md\\:grid-cols-3 {
+        grid-template-columns: 1fr !important;
+        gap: 1rem !important;
+    }
+    
+    /* Flex layouts */
+    .flex.flex-wrap.gap-4 {
+        flex-direction: column !important;
+    }
+    
+    .flex.justify-between {
+        flex-direction: column !important;
+        gap: 1rem !important;
+    }
+    
+    /* Step boxes */
+    .step-box {
+        padding: 0.75rem !important;
+        font-size: 0.875rem !important;
+    }
+    
+    /* Answer options */
+    .answer-option {
+        padding: 0.75rem 1rem !important;
+        font-size: 0.875rem !important;
+    }
+    
+    /* Profile image on About page */
+    .w-48.h-48 {
+        width: 8rem !important;
+        height: 8rem !important;
+    }
+    
+    /* Footer */
+    footer {
+        padding: 2rem 1rem !important;
+    }
+    
+    footer .text-sm {
+        font-size: 0.75rem !important;
+    }
+}
+
+/* Tablet (768px - 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+    /* Typography */
+    h1 {
+        font-size: 3rem !important;
+    }
+    
+    h2 {
+        font-size: 2.5rem !important;
+    }
+    
+    h3 {
+        font-size: 1.75rem !important;
+    }
+    
+    /* Navigation */
+    nav .hidden.md\\:flex {
+        display: flex !important;
+        font-size: 0.875rem !important;
+        gap: 1rem !important;
+    }
+    
+    /* Sections */
+    section {
+        padding: 4rem 2rem !important;
+    }
+    
+    /* Cards */
+    .glass-card {
+        padding: 2rem !important;
+    }
+    
+    /* Buttons */
+    .btn-primary, .btn-secondary {
+        padding: 0.875rem 1.75rem !important;
+    }
+    
+    /* Grid layouts - 2 columns for tablet */
+    .grid.md\\:grid-cols-3 {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+    
+    /* Container max width */
+    .container {
+        max-width: 720px !important;
+    }
+    
+    /* Profile image */
+    .w-48.h-48 {
+        width: 10rem !important;
+        height: 10rem !important;
+    }
+}
+
+/* Laptop/Desktop (1024px - 1279px) */
+@media (min-width: 1024px) and (max-width: 1279px) {
+    .container {
+        max-width: 960px !important;
+    }
+    
+    /* Typography */
+    h1 {
+        font-size: 3.5rem !important;
+    }
+    
+    h2 {
+        font-size: 3rem !important;
+    }
+}
+
+/* Large Desktop (1280px and above) */
+@media (min-width: 1280px) {
+    .container {
+        max-width: 1200px !important;
+    }
+}
+
+/* Landscape orientation for mobile */
+@media (max-width: 767px) and (orientation: landscape) {
+    section.min-h-screen {
+        min-height: auto !important;
+        padding: 2rem 1rem !important;
+    }
+    
+    .typing-text {
+        font-size: 1.75rem !important;
+    }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+    /* Larger touch targets */
+    .btn-primary, .btn-secondary, .answer-option {
+        min-height: 44px !important;
+    }
+    
+    /* Remove hover effects on touch devices */
+    .btn-primary:hover,
+    .btn-secondary:hover,
+    .answer-option:hover {
+        transform: none !important;
+    }
+    
+    /* Tap highlight */
+    * {
+        -webkit-tap-highlight-color: rgba(59, 130, 246, 0.3);
+    }
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Step Box for Examples */
+.step-box {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+}
+
+/* Glow Effect */
+.glow {
+    box-shadow: 0 0 20px rgba(102, 126, 234, 0.6);
+}
+
+/* Navigation Active State */
+.nav-link {
+    position: relative;
+    padding: 0.5rem 0;
+    white-space: nowrap;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #667eea;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Mobile Menu */
+.mobile-menu-btn {
+    display: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 60;
+}
+
+.mobile-menu-btn:hover {
+    background: rgba(59, 130, 246, 0.5) !important;
+}
+
+.mobile-menu {
+    transition: all 0.3s ease;
+    z-index: 50;
+}
+
+.mobile-menu.hidden {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-20px);
+}
+
+.mobile-menu:not(.hidden) {
+    opacity: 1;
+    pointer-events: all;
+    transform: translateY(0);
+}
+
+.mobile-menu .nav-link {
+    font-size: 1.25rem;
+    padding: 1rem 2rem;
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+    display: block;
+    text-align: center;
+}
+
+.mobile-menu .nav-link:hover {
+    background: rgba(59, 130, 246, 0.3);
+    transform: translateX(5px);
+}
+
+.mobile-menu .nav-link::after {
+    display: none;
+}
+
+.mobile-menu-close {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.mobile-menu-close:hover {
+    background: rgba(239, 68, 68, 0.5) !important;
+    transform: scale(1.05);
+}
+
+/* Navbar improvements */
+nav {
+    transition: all 0.3s ease;
+}
+
+nav .container {
+    position: relative;
+}
+
+/* Logo animation */
+.logo-text {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    transition: all 0.3s ease;
+}
+
+.logo-text:hover {
+    transform: scale(1.05);
+}
+
+/* Theme toggle improvements */
+.theme-toggle-btn {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    transition: all 0.3s ease;
+}
+
+.theme-toggle-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+}
+
+.theme-toggle-btn svg {
+    transition: all 0.3s ease;
+}
+
+.theme-toggle-btn:hover svg {
+    stroke: #60a5fa;
+}
+
+/* Theme icon transitions */
+.theme-icon-dark,
+.theme-icon-light {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+body.light-theme .theme-icon-dark {
+    display: none;
+}
+
+body.light-theme .theme-icon-light {
+    display: block !important;
+}
+
+/* Legacy theme toggle (if still used) */
+#themeToggle {
+    position: relative;
+    overflow: hidden;
+    font-weight: 500;
+}
+
+#themeToggle::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(59, 130, 246, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.3s ease, height 0.3s ease;
+}
+
+#themeToggle:hover::before {
+    width: 100%;
+    height: 100%;
+}
+
+#themeToggle span {
+    position: relative;
+    z-index: 1;
+}
+
+/* Profile button */
+.profile-btn {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    transition: all 0.3s ease;
+}
+
+.profile-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+}
+
+.profile-btn.active {
+    background: rgba(59, 130, 246, 0.4);
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.6);
+}
+
+.profile-btn svg {
+    transition: all 0.3s ease;
+}
+
+.profile-btn:hover svg {
+    stroke: #60a5fa;
+}

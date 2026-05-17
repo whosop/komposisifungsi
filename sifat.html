@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sifat-Sifat - Interactive Math Lab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-slate-900 via-blue-900 to-purple-900 text-white font-['Poppins']">
+    
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-slate-900/90 backdrop-blur-lg border-b border-blue-500/20 shadow-lg">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo -->
+                <a href="home.html" class="logo-text text-xl md:text-2xl font-bold cursor-pointer">
+                    Interactive Math Lab
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-1 xl:space-x-2">
+                    <a href="home.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Pembukaan</a>
+                    <a href="pengertian.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Pengertian</a>
+                    <a href="sifat.html" class="nav-link text-blue-400 px-3 py-2 text-sm xl:text-base">Sifat-Sifat</a>
+                    <a href="metode.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Metode</a>
+                    <a href="contoh.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Contoh Soal</a>
+                    <a href="simulator.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Simulator</a>
+                    <a href="penutup.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Penutup</a>
+                </div>
+                
+                <!-- Right side buttons -->
+                <div class="flex items-center gap-2 md:gap-3">
+                    <!-- Profile Button -->
+                    <a href="tentang.html" class="profile-btn p-2 rounded-full bg-blue-500/20 hover:bg-blue-500/40 transition flex items-center justify-center" title="Tentang">
+                        <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                        </svg>
+                    </a>
+                    
+                    <!-- Theme Toggle -->
+                    <button id="themeToggle" class="theme-toggle-btn p-2 rounded-full bg-blue-500/20 hover:bg-blue-500/40 transition flex items-center justify-center" title="Toggle Theme">
+                        <!-- Moon icon (for dark mode) -->
+                        <svg class="theme-icon-dark w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                        </svg>
+                        <!-- Sun icon (for light mode) -->
+                        <svg class="theme-icon-light hidden w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sifat-Sifat Komposisi Fungsi -->
+    <section class="min-h-screen py-12 md:py-20 pt-24 md:pt-32">
+        <div class="container mx-auto px-4 md:px-6">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-8 md:mb-16" data-aos="fade-up">
+                Sifat-Sifat Komposisi Fungsi
+            </h2>
+            
+            <!-- Sifat 1: Tidak Komutatif -->
+            <div class="max-w-5xl mx-auto mb-12" data-aos="fade-up">
+                <div class="glass-card p-8">
+                    <div class="flex items-center mb-6">
+                        <h3 class="text-3xl font-bold text-blue-400">1. Tidak Komutatif</h3>
+                    </div>
+                    <div class="bg-red-500/20 p-6 rounded-lg border border-red-400/30 mb-6">
+                        <p class="text-2xl font-mono text-center mb-3">(f ∘ g)(x) ≠ (g ∘ f)(x)</p>
+                        <p class="text-center text-lg text-red-200">Urutan fungsi MEMENGARUHI hasil</p>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-blue-500/20 p-6 rounded-lg">
+                            <p class="font-bold text-xl mb-3">Contoh Ilustrasi:</p>
+                            <p class="mb-2">Misalkan: f(x) = 2x dan g(x) = x + 3</p>
+                            <div class="mt-4 space-y-2 text-sm">
+                                <p><strong>(f ∘ g)(x):</strong></p>
+                                <p>= f(g(x)) = f(x + 3)</p>
+                                <p>= 2(x + 3) = <strong class="text-blue-400">2x + 6</strong></p>
+                            </div>
+                        </div>
+                        <div class="bg-purple-500/20 p-6 rounded-lg">
+                            <p class="font-bold text-xl mb-3">Bandingkan:</p>
+                            <p class="mb-2">Fungsi yang sama, urutan berbeda</p>
+                            <div class="mt-4 space-y-2 text-sm">
+                                <p><strong>(g ∘ f)(x):</strong></p>
+                                <p>= g(f(x)) = g(2x)</p>
+                                <p>= 2x + 3 = <strong class="text-purple-400">2x + 3</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                        <div class="mt-6 bg-yellow-500/20 p-4 rounded-lg border border-yellow-400/30">
+                        <p class="text-center font-bold">Kesimpulan: 2x + 6 ≠ 2x + 3, maka urutan sangat penting!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sifat 2: Asosiatif -->
+            <div class="max-w-5xl mx-auto mb-12" data-aos="fade-up">
+                <div class="glass-card p-8">
+                    <div class="flex items-center mb-6">
+                        <h3 class="text-3xl font-bold text-blue-400">2. Sifat Asosiatif</h3>
+                    </div>
+                    <div class="bg-green-500/20 p-6 rounded-lg border border-green-400/30 mb-6">
+                        <p class="text-2xl font-mono text-center mb-3">((f ∘ g) ∘ h)(x) = (f ∘ (g ∘ h))(x)</p>
+                        <p class="text-center text-lg text-green-200">Pengelompokan TIDAK mengubah hasil akhir</p>
+                    </div>
+                    <div class="bg-slate-700/30 p-6 rounded-lg">
+                        <p class="font-bold text-xl mb-4">Penjelasan:</p>
+                        <p class="mb-4 leading-relaxed">
+                            Ketika ada tiga fungsi atau lebih yang dikomposisikan, kita bebas mengelompokkan 
+                            fungsi mana yang dikerjakan terlebih dahulu. Hasilnya akan tetap sama.
+                        </p>
+                        <div class="grid md:grid-cols-2 gap-4 mt-4">
+                            <div class="bg-blue-500/20 p-4 rounded-lg">
+                                <p class="font-bold mb-2">Cara 1: Kerjakan (f ∘ g) dulu</p>
+                                <p class="text-sm">((f ∘ g) ∘ h)(x)</p>
+                            </div>
+                            <div class="bg-purple-500/20 p-4 rounded-lg">
+                                <p class="font-bold mb-2">Cara 2: Kerjakan (g ∘ h) dulu</p>
+                                <p class="text-sm">(f ∘ (g ∘ h))(x)</p>
+                            </div>
+                        </div>
+                        <p class="text-center mt-4 text-green-400 font-bold">Kedua cara menghasilkan nilai yang sama!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sifat 3: Elemen Identitas -->
+            <div class="max-w-5xl mx-auto mb-12" data-aos="fade-up">
+                <div class="glass-card p-8">
+                    <div class="flex items-center mb-6">
+                        <h3 class="text-3xl font-bold text-blue-400">3. Elemen Identitas</h3>
+                    </div>
+                    <div class="bg-yellow-500/20 p-6 rounded-lg border border-yellow-400/30 mb-6">
+                        <p class="text-2xl font-mono text-center mb-2">I(x) = x</p>
+                        <p class="text-xl font-mono text-center mb-3">(f ∘ I)(x) = (I ∘ f)(x) = f(x)</p>
+                        <p class="text-center text-lg text-yellow-200">Fungsi identitas TIDAK mengubah nilai</p>
+                    </div>
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="bg-blue-500/20 p-6 rounded-lg text-center">
+                            <p class="font-bold mb-2">Input</p>
+                            <p class="text-sm">Nilai x masuk</p>
+                        </div>
+                        <div class="bg-purple-500/20 p-6 rounded-lg text-center">
+                            <p class="font-bold mb-2">Fungsi Identitas</p>
+                            <p class="text-sm">I(x) = x<br>Tidak mengubah apapun</p>
+                        </div>
+                        <div class="bg-green-500/20 p-6 rounded-lg text-center">
+                            <p class="font-bold mb-2">Output</p>
+                            <p class="text-sm">Nilai tetap x</p>
+                        </div>
+                    </div>
+                    <div class="mt-6 bg-slate-700/30 p-6 rounded-lg">
+                        <p class="font-bold text-xl mb-3">Analogi Sederhana:</p>
+                        <p class="leading-relaxed">
+                            Fungsi identitas seperti <strong>cermin</strong>. Apapun yang masuk, keluar dalam bentuk yang sama. 
+                            Jika dikomposisikan dengan fungsi lain, fungsi identitas tidak mengubah hasil fungsi tersebut.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="flex justify-between max-w-5xl mx-auto mt-12" data-aos="fade-up">
+                <a href="pengertian.html" class="btn-secondary">
+                    ← Kembali ke Pengertian
+                </a>
+                <a href="metode.html" class="btn-primary">
+                    Lanjut ke Metode →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900/80 backdrop-blur-md border-t border-blue-500/20 py-8">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <p class="text-blue-200 mb-3">© 2026 Interactive Math Lab.</p>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-4 text-sm text-blue-300">
+                    <a href="https://www.instagram.com/shofiyatulng/?hl=en" target="_blank" class="hover:text-blue-400 transition">
+                        Instagram: @shofiyatulng
+                    </a>
+                    <span class="hidden md:inline">|</span>
+                    <a href="mailto:shofiyatulnur08@gmail.com" class="hover:text-blue-400 transition">
+                        Email: shofiyatulnur08@gmail.com
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="common.js"></script>
+</body>
+</html>

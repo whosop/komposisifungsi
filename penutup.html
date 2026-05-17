@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penutup - Interactive Math Lab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-slate-900 via-blue-900 to-purple-900 text-white font-['Poppins']">
+    
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-slate-900/90 backdrop-blur-lg border-b border-blue-500/20 shadow-lg">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo -->
+                <a href="home.html" class="logo-text text-xl md:text-2xl font-bold cursor-pointer">
+                    Interactive Math Lab
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-1 xl:space-x-2">
+                    <a href="home.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Pembukaan</a>
+                    <a href="pengertian.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Pengertian</a>
+                    <a href="sifat.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Sifat-Sifat</a>
+                    <a href="metode.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Metode</a>
+                    <a href="contoh.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Contoh Soal</a>
+                    <a href="simulator.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Simulator</a>
+                    <a href="penutup.html" class="nav-link text-blue-400 px-3 py-2 text-sm xl:text-base">Penutup</a>
+                </div>
+                
+                <!-- Right side buttons -->
+                <div class="flex items-center gap-2 md:gap-3">
+                    <!-- Profile Button -->
+                    <a href="tentang.html" class="profile-btn p-2 rounded-full bg-blue-500/20 hover:bg-blue-500/40 transition flex items-center justify-center" title="Tentang">
+                        <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                        </svg>
+                    </a>
+                    
+                    <!-- Theme Toggle -->
+                    <button id="themeToggle" class="theme-toggle-btn p-2 rounded-full bg-blue-500/20 hover:bg-blue-500/40 transition flex items-center justify-center" title="Toggle Theme">
+                        <!-- Moon icon (for dark mode) -->
+                        <svg class="theme-icon-dark w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                        </svg>
+                        <!-- Sun icon (for light mode) -->
+                        <svg class="theme-icon-light hidden w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Penutup Section -->
+    <section class="min-h-screen py-12 md:py-20 pt-24 md:pt-32">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-8 md:mb-16" data-aos="fade-up">
+                Penutup
+            </h2>
+            
+            <!-- Ringkasan Materi -->
+            <div class="max-w-5xl mx-auto mb-12" data-aos="fade-up">
+                <div class="glass-card p-8">
+                    <div class="text-center mb-8">
+                        <h3 class="text-3xl font-bold mt-4 text-blue-400">Ringkasan Poin Penting</h3>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <!-- Definisi -->
+                        <div class="bg-blue-500/20 p-6 rounded-lg border border-blue-400/30">
+                            <div class="flex items-center mb-4">
+                                <h4 class="text-xl font-bold">Definisi</h4>
+                            </div>
+                            <p class="leading-relaxed">
+                                Komposisi fungsi adalah penggabungan dua atau lebih fungsi secara berurutan, 
+                                di mana hasil fungsi pertama menjadi input fungsi kedua.
+                            </p>
+                            <p class="mt-3 text-center font-mono text-lg">(g ∘ f)(x) = g(f(x))</p>
+                        </div>
+
+                        <!-- Syarat -->
+                        <div class="bg-purple-500/20 p-6 rounded-lg border border-purple-400/30">
+                            <div class="flex items-center mb-4">
+                                <h4 class="text-xl font-bold">Syarat</h4>
+                            </div>
+                            <p class="leading-relaxed">
+                                Komposisi dapat dilakukan jika irisan daerah hasil fungsi pertama dan 
+                                daerah asal fungsi kedua tidak kosong.
+                            </p>
+                            <p class="mt-3 text-center font-mono text-lg">R<sub>f</sub> ∩ D<sub>g</sub> ≠ ∅</p>
+                        </div>
+
+                        <!-- Sifat-Sifat -->
+                        <div class="bg-green-500/20 p-6 rounded-lg border border-green-400/30">
+                            <div class="flex items-center mb-4">
+                                <h4 class="text-xl font-bold">Sifat-Sifat</h4>
+                            </div>
+                            <ul class="space-y-2">
+                                <li class="flex items-start">
+                                    <span class="mr-2">•</span>
+                                    <span><strong>Tidak Komutatif:</strong> (f ∘ g) ≠ (g ∘ f)</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="mr-2">•</span>
+                                    <span><strong>Asosiatif:</strong> ((f ∘ g) ∘ h) = (f ∘ (g ∘ h))</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="mr-2">•</span>
+                                    <span><strong>Elemen Identitas:</strong> (f ∘ I) = f</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Cara Menghitung -->
+                        <div class="bg-yellow-500/20 p-6 rounded-lg border border-yellow-400/30">
+                            <div class="flex items-center mb-4">
+                                <h4 class="text-xl font-bold">Cara Menghitung</h4>
+                            </div>
+                            <ul class="space-y-2">
+                                <li class="flex items-start">
+                                    <span class="mr-2">1.</span>
+                                    <span><strong>Rumus:</strong> Substitusi fungsi bagian dalam</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="mr-2">2.</span>
+                                    <span><strong>Nilai:</strong> Hitung fungsi dalam terlebih dahulu</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <span class="mr-2">3.</span>
+                                    <span><strong>Fungsi Pembentuk:</strong> Gunakan aljabar untuk mencari</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Motivasi -->
+            <div class="max-w-4xl mx-auto mb-12" data-aos="fade-up">
+                <div class="glass-card p-8 text-center">
+                    <h3 class="text-3xl font-bold mb-6 text-blue-400">Motivasi Belajar Matematika</h3>
+                    <div class="space-y-6 text-lg leading-relaxed">
+                        <p class="text-xl">
+                            <strong>"Matematika bukan tentang angka, persamaan, atau algoritma. 
+                            Matematika adalah tentang pemahaman."</strong>
+                        </p>
+                        <div class="grid md:grid-cols-3 gap-6 mt-8">
+                            <div class="bg-blue-500/20 p-6 rounded-lg">
+                                <p class="font-bold mb-2">Terus Berlatih</p>
+                                <p class="text-sm">Semakin banyak latihan, semakin mahir Anda</p>
+                            </div>
+                            <div class="bg-purple-500/20 p-6 rounded-lg">
+                                <p class="font-bold mb-2">Pahami Konsep</p>
+                                <p class="text-sm">Jangan hanya menghafal, tapi mengerti</p>
+                            </div>
+                            <div class="bg-green-500/20 p-6 rounded-lg">
+                                <p class="font-bold mb-2">Jangan Menyerah</p>
+                                <p class="text-sm">Setiap kesalahan adalah pembelajaran</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ajakan Latihan -->
+            <div class="max-w-4xl mx-auto mb-12" data-aos="fade-up">
+                <div class="glass-card p-8">
+                    <div class="text-center">
+                        <h3 class="text-3xl font-bold mb-6 text-blue-400">Saatnya Berlatih!</h3>
+                        <p class="text-xl mb-8 leading-relaxed">
+                            Sekarang giliran Anda untuk mencoba! Gunakan simulator untuk 
+                            berlatih dengan berbagai fungsi. Semakin banyak Anda berlatih, 
+                            semakin mudah memahami konsep komposisi fungsi.
+                        </p>
+                        <div class="flex flex-wrap gap-4 justify-center">
+                            <a href="simulator.html" class="btn-primary text-lg px-8 py-4">
+                                Coba Simulator
+                            </a>
+                            <a href="pengertian.html" class="btn-secondary text-lg px-8 py-4">
+                                Pelajari Lagi
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quote Penutup -->
+            <div class="max-w-3xl mx-auto mt-12 mb-12" data-aos="fade-up">
+                <div class="text-center">
+                    <p class="text-2xl italic text-blue-300">
+                        "Matematika adalah bahasa yang digunakan Tuhan untuk menulis alam semesta."
+                    </p>
+                    <p class="text-lg mt-4 text-gray-400">- Galileo Galilei</p>
+                </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="flex justify-between max-w-4xl mx-auto mt-12" data-aos="fade-up">
+                <a href="simulator.html" class="btn-secondary">
+                    ← Kembali ke Simulator
+                </a>
+                <a href="home.html" class="btn-primary">
+                    Kembali ke Awal →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900/80 backdrop-blur-md border-t border-blue-500/20 py-8">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <p class="text-blue-200 mb-3">© 2026 Interactive Math Lab.</p>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-4 text-sm text-blue-300">
+                    <a href="https://www.instagram.com/shofiyatulng/?hl=en" target="_blank" class="hover:text-blue-400 transition">
+                        Instagram: @shofiyatulng
+                    </a>
+                    <span class="hidden md:inline">|</span>
+                    <a href="mailto:shofiyatulnur08@gmail.com" class="hover:text-blue-400 transition">
+                        Email: shofiyatulnur08@gmail.com
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="common.js"></script>
+</body>
+</html>

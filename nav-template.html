@@ -1,0 +1,39 @@
+<!-- Navigation Template - Copy this to all pages -->
+<!-- Replace [ACTIVE_PAGE] with the appropriate page name -->
+
+<nav class="fixed w-full z-50 bg-slate-900/90 backdrop-blur-lg border-b border-blue-500/20 shadow-lg">
+    <div class="container mx-auto px-4 md:px-6">
+        <div class="flex items-center justify-between h-16 md:h-20">
+            <!-- Logo -->
+            <a href="home.html" class="logo-text text-xl md:text-2xl font-bold cursor-pointer">
+                Interactive Math Lab
+            </a>
+            
+            <!-- Desktop Navigation -->
+            <div class="hidden lg:flex items-center space-x-1 xl:space-x-2">
+                <a href="home.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400 [ACTIVE:home]">Pembukaan</a>
+                <a href="pengertian.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400 [ACTIVE:pengertian]">Pengertian</a>
+                <a href="sifat.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400 [ACTIVE:sifat]">Sifat-Sifat</a>
+                <a href="metode.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400 [ACTIVE:metode]">Metode</a>
+                <a href="contoh.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400 [ACTIVE:contoh]">Contoh Soal</a>
+                <a href="simulator.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400 [ACTIVE:simulator]">Simulator</a>
+                <a href="penutup.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400 [ACTIVE:penutup]">Penutup</a>
+                <a href="tentang.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400 [ACTIVE:tentang]">Tentang</a>
+            </div>
+            
+            <!-- Right side buttons -->
+            <div class="flex items-center gap-2 md:gap-3">
+                <button id="themeToggle" class="px-3 md:px-4 py-2 rounded-lg bg-blue-500/20 hover:bg-blue-500/40 transition text-sm md:text-base font-medium">
+                    <span>Theme</span>
+                </button>
+                <!-- Mobile menu button will be inserted here by JS -->
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Instructions:
+1. Replace [ACTIVE:pagename] with "text-blue-400" for the current page
+2. Example for home.html: Replace [ACTIVE:home] with "text-blue-400"
+3. Remove [ACTIVE:xxx] markers for non-active pages
+-->

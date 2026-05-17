@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Interactive Math Lab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-slate-900 via-blue-900 to-purple-900 text-white font-['Poppins']">
+    
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-slate-900/90 backdrop-blur-lg border-b border-blue-500/20 shadow-lg">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo -->
+                <a href="home.html" class="logo-text text-xl md:text-2xl font-bold cursor-pointer">
+                    Interactive Math Lab
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-1 xl:space-x-2">
+                    <a href="home.html" class="nav-link text-blue-400 px-3 py-2 text-sm xl:text-base">Pembukaan</a>
+                    <a href="pengertian.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Pengertian</a>
+                    <a href="sifat.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Sifat-Sifat</a>
+                    <a href="metode.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Metode</a>
+                    <a href="contoh.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Contoh Soal</a>
+                    <a href="simulator.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Simulator</a>
+                    <a href="penutup.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Penutup</a>
+                </div>
+                
+                <!-- Right side buttons -->
+                <div class="flex items-center gap-2 md:gap-3">
+                    <!-- Profile Button -->
+                    <a href="tentang.html" class="profile-btn p-2 rounded-full bg-blue-500/20 hover:bg-blue-500/40 transition flex items-center justify-center" title="Tentang">
+                        <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                        </svg>
+                    </a>
+                    
+                    <!-- Theme Toggle -->
+                    <button id="themeToggle" class="theme-toggle-btn p-2 rounded-full bg-blue-500/20 hover:bg-blue-500/40 transition flex items-center justify-center" title="Toggle Theme">
+                        <!-- Moon icon (for dark mode) -->
+                        <svg class="theme-icon-dark w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                        </svg>
+                        <!-- Sun icon (for light mode) -->
+                        <svg class="theme-icon-light hidden w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                        </svg>
+                    </button>
+                    <!-- Mobile menu button will be inserted here by JS -->
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section / Pembukaan -->
+    <section class="min-h-screen flex items-center justify-center relative overflow-hidden">
+        <!-- Background Animation -->
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="math-bg"></div>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="container mx-auto px-4 md:px-6 relative z-10 py-24 md:py-32">
+            <div class="text-center max-w-5xl mx-auto" data-aos="fade-up">
+                <!-- Title -->
+                <h1 class="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-4 md:mb-6 typing-text">
+                    Komposisi Fungsi
+                </h1>
+                
+                <!-- Subtitle -->
+                <p class="text-base md:text-lg lg:text-xl xl:text-2xl mb-6 md:mb-8 text-blue-200 max-w-3xl mx-auto leading-relaxed">
+                    Penggabungan dua atau lebih fungsi secara berurutan untuk membentuk fungsi baru
+                </p>
+                
+                <!-- Formula Card -->
+                <div class="glass-card inline-block px-6 md:px-8 lg:px-10 py-5 md:py-6 lg:py-8 mb-8 md:mb-10 max-w-2xl mx-auto" data-aos="zoom-in" data-aos-delay="100">
+                    <p class="text-2xl md:text-3xl lg:text-4xl font-mono mb-3 md:mb-4">(g ∘ f)(x) = g(f(x))</p>
+                    <p class="text-sm md:text-base text-blue-300 leading-relaxed">
+                        Fungsi f dikerjakan terlebih dahulu, lalu hasilnya dimasukkan ke fungsi g
+                    </p>
+                </div>
+                
+                <!-- Importance Section -->
+                <div class="max-w-3xl mx-auto glass-card p-6 md:p-8 mb-8 md:mb-10 text-left" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-xl md:text-2xl lg:text-3xl font-bold mb-4 md:mb-6 text-center text-blue-400">
+                        Mengapa Materi Ini Penting?
+                    </h3>
+                    <ul class="space-y-3 md:space-y-4 text-base md:text-lg">
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-blue-400 mr-3 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <span>Memahami hubungan antar fungsi dalam matematika</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-blue-400 mr-3 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <span>Dasar untuk mempelajari kalkulus dan analisis fungsi</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-blue-400 mr-3 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <span>Aplikasi dalam pemrograman dan pemodelan matematika</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-blue-400 mr-3 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <span>Melatih kemampuan berpikir logis dan sistematis</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center" data-aos="fade-up" data-aos-delay="300">
+                    <a href="pengertian.html" class="btn-primary w-full sm:w-auto">
+                        <span class="flex items-center justify-center gap-2">
+                            Mulai Belajar
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                            </svg>
+                        </span>
+                    </a>
+                    <a href="simulator.html" class="btn-secondary w-full sm:w-auto">
+                        <span class="flex items-center justify-center gap-2">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            Coba Simulator
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Down Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce hidden md:block" data-aos="fade-up" data-aos-delay="400">
+            <a href="#content" class="flex flex-col items-center gap-2 text-blue-400 hover:text-blue-300 transition">
+                <span class="text-sm">Scroll untuk lanjut</span>
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+            </a>
+        </div>
+    </section>
+    
+    <!-- Quick Navigation Section -->
+    <section id="content" class="py-16 md:py-20 bg-slate-900/50">
+        <div class="container mx-auto px-4 md:px-6">
+            <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold text-center mb-10 md:mb-12" data-aos="fade-up">
+                Jelajahi Materi
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                <!-- Card 1 -->
+                <a href="pengertian.html" class="glass-card p-6 hover:scale-105 transition-transform duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-blue-400 mb-4">
+                        <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-center">Pengertian</h3>
+                    <p class="text-sm text-gray-300 text-center">Pelajari definisi dan konsep dasar komposisi fungsi</p>
+                </a>
+                
+                <!-- Card 2 -->
+                <a href="sifat.html" class="glass-card p-6 hover:scale-105 transition-transform duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-purple-400 mb-4">
+                        <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-center">Sifat-Sifat</h3>
+                    <p class="text-sm text-gray-300 text-center">Kenali sifat-sifat penting dalam komposisi fungsi</p>
+                </a>
+                
+                <!-- Card 3 -->
+                <a href="metode.html" class="glass-card p-6 hover:scale-105 transition-transform duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-green-400 mb-4">
+                        <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-center">Metode</h3>
+                    <p class="text-sm text-gray-300 text-center">Pelajari cara menghitung komposisi fungsi</p>
+                </a>
+                
+                <!-- Card 4 -->
+                <a href="contoh.html" class="glass-card p-6 hover:scale-105 transition-transform duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-yellow-400 mb-4">
+                        <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-center">Contoh Soal</h3>
+                    <p class="text-sm text-gray-300 text-center">Latihan dengan berbagai contoh soal lengkap</p>
+                </a>
+                
+                <!-- Card 5 -->
+                <a href="simulator.html" class="glass-card p-6 hover:scale-105 transition-transform duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-red-400 mb-4">
+                        <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-center">Simulator</h3>
+                    <p class="text-sm text-gray-300 text-center">Coba simulator interaktif untuk berlatih</p>
+                </a>
+                
+                <!-- Card 6 -->
+                <a href="penutup.html" class="glass-card p-6 hover:scale-105 transition-transform duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-pink-400 mb-4">
+                        <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-center">Penutup</h3>
+                    <p class="text-sm text-gray-300 text-center">Ringkasan dan kesimpulan materi</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900/80 backdrop-blur-md border-t border-blue-500/20 py-8">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <p class="text-blue-200 mb-3">© 2026 Interactive Math Lab.</p>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-4 text-sm text-blue-300">
+                    <a href="https://www.instagram.com/shofiyatulng/?hl=en" target="_blank" class="hover:text-blue-400 transition">
+                        Instagram: @shofiyatulng
+                    </a>
+                    <span class="hidden md:inline">|</span>
+                    <a href="mailto:shofiyatulnur08@gmail.com" class="hover:text-blue-400 transition">
+                        Email: shofiyatulnur08@gmail.com
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="common.js"></script>
+</body>
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh Soal - Interactive Math Lab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-slate-900 via-blue-900 to-purple-900 text-white font-['Poppins']">
+    
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-slate-900/90 backdrop-blur-lg border-b border-blue-500/20 shadow-lg">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo -->
+                <a href="home.html" class="logo-text text-xl md:text-2xl font-bold cursor-pointer">
+                    Interactive Math Lab
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-1 xl:space-x-2">
+                    <a href="home.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Pembukaan</a>
+                    <a href="pengertian.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Pengertian</a>
+                    <a href="sifat.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Sifat-Sifat</a>
+                    <a href="metode.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Metode</a>
+                    <a href="contoh.html" class="nav-link text-blue-400 px-3 py-2 text-sm xl:text-base">Contoh Soal</a>
+                    <a href="simulator.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Simulator</a>
+                    <a href="penutup.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Penutup</a>
+                </div>
+                
+                <!-- Right side buttons -->
+                <div class="flex items-center gap-2 md:gap-3">
+                    <!-- Profile Button -->
+                    <a href="tentang.html" class="profile-btn p-2 rounded-full bg-blue-500/20 hover:bg-blue-500/40 transition flex items-center justify-center" title="Tentang">
+                        <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                        </svg>
+                    </a>
+                    
+                    <!-- Theme Toggle -->
+                    <button id="themeToggle" class="theme-toggle-btn p-2 rounded-full bg-blue-500/20 hover:bg-blue-500/40 transition flex items-center justify-center" title="Toggle Theme">
+                        <!-- Moon icon (for dark mode) -->
+                        <svg class="theme-icon-dark w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                        </svg>
+                        <!-- Sun icon (for light mode) -->
+                        <svg class="theme-icon-light hidden w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contoh Soal Section -->
+    <section class="min-h-screen py-12 md:py-20 pt-24 md:pt-32">
+        <div class="container mx-auto px-4 md:px-6">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-8 md:mb-16" data-aos="fade-up">
+                Contoh Soal dan Penyelesaian
+            </h2>
+            
+            <!-- Contoh 1 -->
+            <div class="max-w-5xl mx-auto mb-12" data-aos="fade-up">
+                <div class="glass-card p-8">
+                    <div class="flex items-center mb-6">
+                        <span class="bg-blue-500 text-white w-12 h-12 rounded-full flex items-center justify-center text-2xl font-bold mr-4">1</span>
+                        <h3 class="text-3xl font-bold text-blue-400">Menentukan Rumus Komposisi</h3>
+                    </div>
+                    
+                    <div class="bg-blue-500/20 p-6 rounded-lg border border-blue-400/30 mb-6">
+                        <p class="text-xl font-bold mb-3">Soal:</p>
+                        <p class="text-lg mb-2">Diketahui:</p>
+                        <p class="text-xl font-mono ml-4 mb-2">f(x) = 2x - 1</p>
+                        <p class="text-xl font-mono ml-4 mb-4">g(x) = x² - 3x + 5</p>
+                        <p class="text-lg font-bold">Tentukan (g ∘ f)(x)!</p>
+                    </div>
+
+                    <div class="bg-slate-700/30 p-6 rounded-lg mb-4">
+                        <p class="text-xl font-bold mb-4 text-green-400">Penyelesaian:</p>
+                        <div class="space-y-4 text-lg">
+                            <div class="step-box">
+                                <p class="font-bold text-blue-300">Langkah 1: Pahami yang ditanya</p>
+                                <p class="ml-4">(g ∘ f)(x) = g(f(x))</p>
+                                <p class="ml-4 text-sm text-gray-300">Artinya: substitusi f(x) ke dalam g(x)</p>
+                            </div>
+
+                            <div class="step-box">
+                                <p class="font-bold text-blue-300">Langkah 2: Substitusi f(x) ke dalam g(x)</p>
+                                <p class="ml-4">g(x) = x² - 3x + 5</p>
+                                <p class="ml-4">g(f(x)) = (f(x))² - 3(f(x)) + 5</p>
+                                <p class="ml-4">g(f(x)) = (2x - 1)² - 3(2x - 1) + 5</p>
+                            </div>
+
+                            <div class="step-box">
+                                <p class="font-bold text-blue-300">Langkah 3: Jabarkan (2x - 1)²</p>
+                                <p class="ml-4">(2x - 1)² = (2x - 1)(2x - 1)</p>
+                                <p class="ml-4">= 4x² - 2x - 2x + 1</p>
+                                <p class="ml-4">= 4x² - 4x + 1</p>
+                            </div>
+
+                            <div class="step-box">
+                                <p class="font-bold text-blue-300">Langkah 4: Jabarkan -3(2x - 1)</p>
+                                <p class="ml-4">-3(2x - 1) = -6x + 3</p>
+                            </div>
+
+                            <div class="step-box">
+                                <p class="font-bold text-blue-300">Langkah 5: Gabungkan semua suku</p>
+                                <p class="ml-4">g(f(x)) = (4x² - 4x + 1) + (-6x + 3) + 5</p>
+                                <p class="ml-4">= 4x² - 4x + 1 - 6x + 3 + 5</p>
+                                <p class="ml-4">= 4x² - 10x + 9</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-r from-green-500/20 to-blue-500/20 p-6 rounded-lg border border-green-400/30">
+                        <p class="text-2xl font-bold text-center">
+                            Jawaban: <span class="text-green-400">(g ∘ f)(x) = 4x² - 10x + 9</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contoh 2 -->
+            <div class="max-w-5xl mx-auto mb-12" data-aos="fade-up">
+                <div class="glass-card p-8">
+                    <div class="flex items-center mb-6">
+                        <span class="bg-purple-500 text-white w-12 h-12 rounded-full flex items-center justify-center text-2xl font-bold mr-4">2</span>
+                        <h3 class="text-3xl font-bold text-blue-400">Menentukan Nilai Komposisi</h3>
+                    </div>
+                    
+                    <div class="bg-purple-500/20 p-6 rounded-lg border border-purple-400/30 mb-6">
+                        <p class="text-xl font-bold mb-3">Soal:</p>
+                        <p class="text-lg mb-2">Diketahui:</p>
+                        <p class="text-xl font-mono ml-4 mb-2">f(x) = x² - 4x + 2</p>
+                        <p class="text-xl font-mono ml-4 mb-4">g(x) = x - 2</p>
+                        <p class="text-lg font-bold">Tentukan (f ∘ g)(-1)!</p>
+                    </div>
+
+                    <div class="bg-slate-700/30 p-6 rounded-lg mb-4">
+                        <p class="text-xl font-bold mb-4 text-green-400">Penyelesaian:</p>
+                        <div class="space-y-4 text-lg">
+                            <div class="step-box">
+                                <p class="font-bold text-purple-300">Langkah 1: Pahami yang ditanya</p>
+                                <p class="ml-4">(f ∘ g)(-1) = f(g(-1))</p>
+                                <p class="ml-4 text-sm text-gray-300">Artinya: hitung g(-1) terlebih dahulu, lalu masukkan hasilnya ke f(x)</p>
+                            </div>
+
+                            <div class="step-box">
+                                <p class="font-bold text-purple-300">Langkah 2: Hitung g(-1)</p>
+                                <p class="ml-4">g(x) = x - 2</p>
+                                <p class="ml-4">g(-1) = (-1) - 2</p>
+                                <p class="ml-4 text-xl"><strong>g(-1) = -3</strong></p>
+                            </div>
+
+                            <div class="step-box">
+                                <p class="font-bold text-purple-300">Langkah 3: Hitung f(g(-1)) = f(-3)</p>
+                                <p class="ml-4">f(x) = x² - 4x + 2</p>
+                                <p class="ml-4">f(-3) = (-3)² - 4(-3) + 2</p>
+                            </div>
+
+                            <div class="step-box">
+                                <p class="font-bold text-purple-300">Langkah 4: Hitung setiap suku</p>
+                                <p class="ml-4">(-3)² = 9</p>
+                                <p class="ml-4">-4(-3) = 12</p>
+                                <p class="ml-4">Konstanta = 2</p>
+                            </div>
+
+                            <div class="step-box">
+                                <p class="font-bold text-purple-300">Langkah 5: Jumlahkan semua</p>
+                                <p class="ml-4">f(-3) = 9 + 12 + 2</p>
+                                <p class="ml-4 text-xl"><strong>f(-3) = 23</strong></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-r from-green-500/20 to-purple-500/20 p-6 rounded-lg border border-green-400/30">
+                        <p class="text-2xl font-bold text-center">
+                            Jawaban: <span class="text-green-400">(f ∘ g)(-1) = 23</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contoh 3 -->
+            <div class="max-w-5xl mx-auto mb-12" data-aos="fade-up">
+                <div class="glass-card p-8">
+                    <div class="flex items-center mb-6">
+                        <span class="bg-yellow-500 text-white w-12 h-12 rounded-full flex items-center justify-center text-2xl font-bold mr-4">3</span>
+                        <h3 class="text-3xl font-bold text-blue-400">Menentukan Fungsi Pembentuk</h3>
+                    </div>
+                    
+                    <div class="bg-yellow-500/20 p-6 rounded-lg border border-yellow-400/30 mb-6">
+                        <p class="text-xl font-bold mb-3">Soal:</p>
+                        <p class="text-lg mb-2">Diketahui:</p>
+                        <p class="text-xl font-mono ml-4 mb-2">f(x) = 3x + 2</p>
+                        <p class="text-xl font-mono ml-4 mb-4">(f ∘ g)(x) = 17 - 12x</p>
+                        <p class="text-lg font-bold">Tentukan g(x)!</p>
+                    </div>
+
+                    <div class="bg-slate-700/30 p-6 rounded-lg mb-4">
+                        <p class="text-xl font-bold mb-4 text-green-400">Penyelesaian:</p>
+                        <div class="space-y-4 text-lg">
+                            <div class="step-box">
+                                <p class="font-bold text-yellow-300">Langkah 1: Tulis persamaan komposisi</p>
+                                <p class="ml-4">(f ∘ g)(x) = f(g(x))</p>
+                                <p class="ml-4">17 - 12x = f(g(x))</p>
+                            </div>
+
+                            <div class="step-box">
+                                <p class="font-bold text-yellow-300">Langkah 2: Substitusi f(x) = 3x + 2</p>
+                                <p class="ml-4">Misalkan g(x) = y, maka:</p>
+                                <p class="ml-4">f(g(x)) = 3(g(x)) + 2</p>
+                                <p class="ml-4">17 - 12x = 3g(x) + 2</p>
+                            </div>
+
+                            <div class="step-box">
+                                <p class="font-bold text-yellow-300">Langkah 3: Isolasi g(x)</p>
+                                <p class="ml-4">17 - 12x = 3g(x) + 2</p>
+                                <p class="ml-4">17 - 12x - 2 = 3g(x)</p>
+                                <p class="ml-4">15 - 12x = 3g(x)</p>
+                            </div>
+
+                            <div class="step-box">
+                                <p class="font-bold text-yellow-300">Langkah 4: Bagi kedua ruas dengan 3</p>
+                                <p class="ml-4">3g(x) = 15 - 12x</p>
+                                <p class="ml-4">g(x) = (15 - 12x) / 3</p>
+                                <p class="ml-4">g(x) = 15/3 - 12x/3</p>
+                                <p class="ml-4 text-xl"><strong>g(x) = 5 - 4x</strong></p>
+                            </div>
+
+                            <div class="step-box">
+                                <p class="font-bold text-yellow-300">Langkah 5: Verifikasi (opsional)</p>
+                                <p class="ml-4">f(g(x)) = f(5 - 4x)</p>
+                                <p class="ml-4">= 3(5 - 4x) + 2</p>
+                                <p class="ml-4">= 15 - 12x + 2</p>
+                                <p class="ml-4">= 17 - 12x ✓ (Sesuai soal)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-r from-green-500/20 to-yellow-500/20 p-6 rounded-lg border border-green-400/30">
+                        <p class="text-2xl font-bold text-center">
+                            Jawaban: <span class="text-green-400">g(x) = 5 - 4x</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tips -->
+            <div class="max-w-4xl mx-auto mb-12" data-aos="fade-up">
+                <div class="glass-card p-8">
+                    <h3 class="text-2xl font-bold mb-6 text-center text-blue-400">Tips Mengerjakan Soal</h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="bg-blue-500/20 p-6 rounded-lg">
+                            <p class="font-bold text-lg mb-2">1. Baca Soal dengan Teliti</p>
+                            <p class="text-sm">Pahami apa yang diketahui dan apa yang ditanyakan</p>
+                        </div>
+                        <div class="bg-purple-500/20 p-6 rounded-lg">
+                            <p class="font-bold text-lg mb-2">2. Tulis Langkah Sistematis</p>
+                            <p class="text-sm">Jangan melompat, tulis setiap langkah dengan jelas</p>
+                        </div>
+                        <div class="bg-green-500/20 p-6 rounded-lg">
+                            <p class="font-bold text-lg mb-2">3. Perhatikan Tanda Kurung</p>
+                            <p class="text-sm">Kesalahan umum terjadi saat menjabarkan kurung</p>
+                        </div>
+                        <div class="bg-yellow-500/20 p-6 rounded-lg">
+                            <p class="font-bold text-lg mb-2">4. Verifikasi Jawaban</p>
+                            <p class="text-sm">Cek kembali dengan substitusi atau cara lain</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="flex justify-between max-w-5xl mx-auto mt-12" data-aos="fade-up">
+                <a href="metode.html" class="btn-secondary">
+                    ← Kembali ke Metode
+                </a>
+                <a href="simulator.html" class="btn-primary">
+                    Lanjut ke Simulator →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900/80 backdrop-blur-md border-t border-blue-500/20 py-8">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <p class="text-blue-200 mb-3">© 2026 Interactive Math Lab.</p>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-4 text-sm text-blue-300">
+                    <a href="https://www.instagram.com/shofiyatulng/?hl=en" target="_blank" class="hover:text-blue-400 transition">
+                        Instagram: @shofiyatulng
+                    </a>
+                    <span class="hidden md:inline">|</span>
+                    <a href="mailto:shofiyatulnur08@gmail.com" class="hover:text-blue-400 transition">
+                        Email: shofiyatulnur08@gmail.com
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="common.js"></script>
+</body>
+</html>

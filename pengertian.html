@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengertian - Interactive Math Lab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-slate-900 via-blue-900 to-purple-900 text-white font-['Poppins']">
+    
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-slate-900/90 backdrop-blur-lg border-b border-blue-500/20 shadow-lg">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo -->
+                <a href="home.html" class="logo-text text-xl md:text-2xl font-bold cursor-pointer">
+                    Interactive Math Lab
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-1 xl:space-x-2">
+                    <a href="home.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Pembukaan</a>
+                    <a href="pengertian.html" class="nav-link text-blue-400 px-3 py-2 text-sm xl:text-base">Pengertian</a>
+                    <a href="sifat.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Sifat-Sifat</a>
+                    <a href="metode.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Metode</a>
+                    <a href="contoh.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Contoh Soal</a>
+                    <a href="simulator.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Simulator</a>
+                    <a href="penutup.html" class="nav-link px-3 py-2 text-sm xl:text-base hover:text-blue-400">Penutup</a>
+                </div>
+                
+                <!-- Right side buttons -->
+                <div class="flex items-center gap-2 md:gap-3">
+                    <!-- Profile Button -->
+                    <a href="tentang.html" class="profile-btn p-2 rounded-full bg-blue-500/20 hover:bg-blue-500/40 transition flex items-center justify-center" title="Tentang">
+                        <svg class="w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
+                        </svg>
+                    </a>
+                    
+                    <!-- Theme Toggle -->
+                    <button id="themeToggle" class="theme-toggle-btn p-2 rounded-full bg-blue-500/20 hover:bg-blue-500/40 transition flex items-center justify-center" title="Toggle Theme">
+                        <!-- Moon icon (for dark mode) -->
+                        <svg class="theme-icon-dark w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                        </svg>
+                        <!-- Sun icon (for light mode) -->
+                        <svg class="theme-icon-light hidden w-5 h-5 md:w-6 md:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                        </svg>
+                    </button>
+                    <!-- Mobile menu button will be inserted here by JS -->
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Pengertian dan Syarat Section -->
+    <section class="min-h-screen py-12 md:py-20 pt-24 md:pt-32">
+        <div class="container mx-auto px-4 md:px-6">
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-8 md:mb-16" data-aos="fade-up">
+                Pengertian dan Syarat Komposisi Fungsi
+            </h2>
+            
+            <!-- Definisi -->
+            <div class="max-w-5xl mx-auto mb-12" data-aos="fade-up">
+                <div class="glass-card p-8">
+                    <h3 class="text-3xl font-bold mb-6 text-blue-400">Definisi</h3>
+                    <p class="text-xl mb-6 leading-relaxed">
+                        <strong>Komposisi fungsi</strong> adalah operasi penggabungan dua atau lebih fungsi secara berurutan, 
+                        di mana hasil dari fungsi pertama menjadi input untuk fungsi kedua.
+                    </p>
+                    <div class="bg-gradient-to-r from-blue-500/20 to-purple-500/20 p-6 rounded-lg border border-blue-400/30">
+                        <p class="text-2xl font-mono text-center mb-2">(g ∘ f)(x) = g(f(x))</p>
+                        <p class="text-center text-blue-200">Dibaca: "g komposisi f dari x"</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mekanisme Kerja -->
+            <div class="grid md:grid-cols-2 gap-6 md:gap-12 items-start mb-8 md:mb-12">
+                <div class="glass-card p-6 md:p-8" data-aos="fade-right">
+                    <h3 class="text-2xl md:text-3xl font-bold mb-4 md:mb-6 text-blue-400">Mekanisme Kerja</h3>
+                    <div class="space-y-3 md:space-y-4 text-base md:text-lg">
+                        <div class="bg-purple-500/20 p-4 rounded-lg border border-purple-400/30">
+                            <p class="font-bold mb-3">Langkah-langkah:</p>
+                            <ol class="list-decimal list-inside space-y-2 md:space-y-3">
+                                <li><strong>Fungsi f(x) dikerjakan terlebih dahulu</strong><br>
+                                    <span class="text-blue-200 text-sm md:text-base">Hitung nilai f(x) dari input x</span>
+                                </li>
+                                <li><strong>Hasilnya dimasukkan ke fungsi g</strong><br>
+                                    <span class="text-blue-200 text-sm md:text-base">Gunakan hasil f(x) sebagai input untuk g</span>
+                                </li>
+                                <li><strong>Hasil akhir adalah g(f(x))</strong><br>
+                                    <span class="text-blue-200 text-sm md:text-base">Nilai ini adalah komposisi fungsi</span>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="glass-card p-6 md:p-8" data-aos="fade-left">
+                    <h3 class="text-2xl md:text-3xl font-bold mb-4 md:mb-6 text-blue-400">Visualisasi Alur</h3>
+                    <div class="space-y-3 md:space-y-4">
+                        <div class="flow-step">
+                            <div class="flow-box bg-slate-500/30">Input: x</div>
+                            <div class="flow-arrow">↓</div>
+                        </div>
+                        <div class="flow-step">
+                            <div class="flow-box bg-blue-500/30">
+                                <strong>Fungsi f</strong><br>
+                                <span class="text-xs md:text-sm">Proses pertama</span><br>
+                                Hasil: f(x)
+                            </div>
+                            <div class="flow-arrow">↓</div>
+                        </div>
+                        <div class="flow-step">
+                            <div class="flow-box bg-purple-500/30">
+                                <strong>Fungsi g</strong><br>
+                                <span class="text-xs md:text-sm">Proses kedua</span><br>
+                                Input: f(x)
+                            </div>
+                            <div class="flow-arrow">↓</div>
+                        </div>
+                        <div class="flow-step">
+                            <div class="flow-box bg-green-500/30">
+                                <strong>Output: g(f(x))</strong><br>
+                                <span class="text-xs md:text-sm">Hasil akhir komposisi</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Syarat Komposisi -->
+            <div class="max-w-5xl mx-auto mb-12" data-aos="fade-up">
+                <div class="glass-card p-8">
+                    <h3 class="text-3xl font-bold mb-6 text-blue-400">Syarat Komposisi Fungsi</h3>
+                    <div class="space-y-6">
+                        <div class="bg-yellow-500/20 p-6 rounded-lg border border-yellow-400/30">
+                            <p class="text-xl font-bold mb-4">Komposisi fungsi dapat dilakukan jika:</p>
+                            <p class="text-lg mb-4">
+                                <strong>Irisan daerah hasil fungsi pertama (R<sub>f</sub>) dan daerah asal fungsi kedua (D<sub>g</sub>) tidak kosong</strong>
+                            </p>
+                            <div class="bg-slate-900/50 p-4 rounded-lg text-center">
+                                <p class="text-2xl font-mono">R<sub>f</sub> ∩ D<sub>g</sub> ≠ ∅</p>
+                            </div>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="bg-green-500/20 p-6 rounded-lg border border-green-400/30">
+                                <p class="font-bold text-xl mb-3">Penjelasan Sederhana:</p>
+                                <p class="text-base leading-relaxed">
+                                    Hasil dari fungsi pertama <strong>harus bisa</strong> menjadi input yang valid untuk fungsi kedua. 
+                                    Artinya, nilai output f(x) harus masuk dalam domain fungsi g.
+                                </p>
+                            </div>
+                            
+                            <div class="bg-blue-500/20 p-6 rounded-lg border border-blue-400/30">
+                                <p class="font-bold text-xl mb-3">Contoh:</p>
+                                <p class="text-base leading-relaxed">
+                                    Jika f(x) = x² menghasilkan nilai positif, dan g(x) = √x hanya menerima input positif, 
+                                    maka komposisi g(f(x)) <strong>dapat dilakukan</strong>.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="flex justify-between max-w-5xl mx-auto mt-12" data-aos="fade-up">
+                <a href="home.html" class="btn-secondary">
+                    ← Kembali ke Pembukaan
+                </a>
+                <a href="sifat.html" class="btn-primary">
+                    Lanjut ke Sifat-Sifat →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900/80 backdrop-blur-md border-t border-blue-500/20 py-8">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <p class="text-blue-200 mb-3">© 2026 Interactive Math Lab.</p>
+                <div class="flex flex-col md:flex-row items-center justify-center gap-4 text-sm text-blue-300">
+                    <a href="https://www.instagram.com/shofiyatulng/?hl=en" target="_blank" class="hover:text-blue-400 transition">
+                        Instagram: @shofiyatulng
+                    </a>
+                    <span class="hidden md:inline">|</span>
+                    <a href="mailto:shofiyatulnur08@gmail.com" class="hover:text-blue-400 transition">
+                        Email: shofiyatulnur08@gmail.com
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="common.js"></script>
+</body>
+</html>
